@@ -1,0 +1,1128 @@
+{
+  "sourceWorkbook": "C:\\Users\\penelope.n\\Desktop\\2026 APRIL - CURRENT RUNNING TIME.xlsx",
+  "assumption": "Sheets are ordered Livingstone toward Nkana-Kitwe. Down trains use the reverse order.",
+  "passenger": [
+    {
+      "sequence": 1,
+      "station": "LIVINGSTONE",
+      "fromPreviousStation": null,
+      "runningMinutesFromPrevious": null,
+      "distanceFromPreviousKm": null,
+      "kilometerageKm": 8.902,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 2,
+      "station": "NATEBE",
+      "fromPreviousStation": "LIVINGSTONE",
+      "runningMinutesFromPrevious": 28,
+      "distanceFromPreviousKm": 14.188,
+      "kilometerageKm": 23.09,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 3,
+      "station": "SENKOBO",
+      "fromPreviousStation": "NATEBE",
+      "runningMinutesFromPrevious": 37,
+      "distanceFromPreviousKm": 18.419,
+      "kilometerageKm": 41.509,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 4,
+      "station": "KABUYU",
+      "fromPreviousStation": "SENKOBO",
+      "runningMinutesFromPrevious": 35,
+      "distanceFromPreviousKm": 17.417,
+      "kilometerageKm": 58.926,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 5,
+      "station": "MAKOLI",
+      "fromPreviousStation": "KABUYU",
+      "runningMinutesFromPrevious": 20,
+      "distanceFromPreviousKm": 10.193,
+      "kilometerageKm": 69.119,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 6,
+      "station": "SIMWAMI",
+      "fromPreviousStation": "MAKOLI",
+      "runningMinutesFromPrevious": 31,
+      "distanceFromPreviousKm": 15.34,
+      "kilometerageKm": 84.459,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 7,
+      "station": "ZIMBA",
+      "fromPreviousStation": "SIMWAMI",
+      "runningMinutesFromPrevious": 13,
+      "distanceFromPreviousKm": 6.591,
+      "kilometerageKm": 91.05,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 8,
+      "station": "MAYOBA",
+      "fromPreviousStation": "ZIMBA",
+      "runningMinutesFromPrevious": 29,
+      "distanceFromPreviousKm": 14.368,
+      "kilometerageKm": 105.418,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 9,
+      "station": "BOWWOOD",
+      "fromPreviousStation": "MAYOBA",
+      "runningMinutesFromPrevious": 29,
+      "distanceFromPreviousKm": 14.251,
+      "kilometerageKm": 119.669,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 10,
+      "station": "CHILESHA",
+      "fromPreviousStation": "BOWWOOD",
+      "runningMinutesFromPrevious": 20,
+      "distanceFromPreviousKm": 10.127,
+      "kilometerageKm": 129.796,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 11,
+      "station": "KALOMO",
+      "fromPreviousStation": "CHILESHA",
+      "runningMinutesFromPrevious": 25,
+      "distanceFromPreviousKm": 16.673,
+      "kilometerageKm": 146.469,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 12,
+      "station": "MUKWELA",
+      "fromPreviousStation": "KALOMO",
+      "runningMinutesFromPrevious": 29,
+      "distanceFromPreviousKm": 19.278,
+      "kilometerageKm": 165.747,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 13,
+      "station": "TARA",
+      "fromPreviousStation": "MUKWELA",
+      "runningMinutesFromPrevious": 26,
+      "distanceFromPreviousKm": 17.596,
+      "kilometerageKm": 183.343,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 14,
+      "station": "SIBANYATI",
+      "fromPreviousStation": "TARA",
+      "runningMinutesFromPrevious": 23,
+      "distanceFromPreviousKm": 15.043,
+      "kilometerageKm": 198.386,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 15,
+      "station": "CHOMA",
+      "fromPreviousStation": "SIBANYATI",
+      "runningMinutesFromPrevious": 28,
+      "distanceFromPreviousKm": 18.573,
+      "kilometerageKm": 216.959,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 16,
+      "station": "SIKALONGO",
+      "fromPreviousStation": "CHOMA",
+      "runningMinutesFromPrevious": 20,
+      "distanceFromPreviousKm": 13.541,
+      "kilometerageKm": 230.5,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 17,
+      "station": "BATOKA",
+      "fromPreviousStation": "SIKALONGO",
+      "runningMinutesFromPrevious": 26,
+      "distanceFromPreviousKm": 17.253,
+      "kilometerageKm": 247.753,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 18,
+      "station": "NACHIBANGA",
+      "fromPreviousStation": "BATOKA",
+      "runningMinutesFromPrevious": 11,
+      "distanceFromPreviousKm": 7.017,
+      "kilometerageKm": 254.77,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 19,
+      "station": "MUZOKA",
+      "fromPreviousStation": "NACHIBANGA",
+      "runningMinutesFromPrevious": 16,
+      "distanceFromPreviousKm": 8.094,
+      "kilometerageKm": 262.864,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 20,
+      "station": "MOOKAMUNGA",
+      "fromPreviousStation": "MUZOKA",
+      "runningMinutesFromPrevious": 18,
+      "distanceFromPreviousKm": 9.18,
+      "kilometerageKm": 272.044,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 21,
+      "station": "PEMBA",
+      "fromPreviousStation": "MOOKAMUNGA",
+      "runningMinutesFromPrevious": 19,
+      "distanceFromPreviousKm": 9.748,
+      "kilometerageKm": 281.792,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 22,
+      "station": "SIWILI",
+      "fromPreviousStation": "PEMBA",
+      "runningMinutesFromPrevious": 17,
+      "distanceFromPreviousKm": 8.708,
+      "kilometerageKm": 290.5,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 23,
+      "station": "CHISEKESI",
+      "fromPreviousStation": "SIWILI",
+      "runningMinutesFromPrevious": 16,
+      "distanceFromPreviousKm": 7.775,
+      "kilometerageKm": 298.275,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 24,
+      "station": "MACHINGA",
+      "fromPreviousStation": "CHISEKESI",
+      "runningMinutesFromPrevious": 25,
+      "distanceFromPreviousKm": 11.009,
+      "kilometerageKm": 309.284,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 25,
+      "station": "MONZE",
+      "fromPreviousStation": "MACHINGA",
+      "runningMinutesFromPrevious": 35,
+      "distanceFromPreviousKm": 8.637,
+      "kilometerageKm": 317.921,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 26,
+      "station": "KAYUNI",
+      "fromPreviousStation": "MONZE",
+      "runningMinutesFromPrevious": 17,
+      "distanceFromPreviousKm": 7.079,
+      "kilometerageKm": 325.0,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 27,
+      "station": "TAMBERO",
+      "fromPreviousStation": "KAYUNI",
+      "runningMinutesFromPrevious": 28,
+      "distanceFromPreviousKm": 8.757,
+      "kilometerageKm": 333.757,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 28,
+      "station": "KAMUZYA",
+      "fromPreviousStation": "TAMBERO",
+      "runningMinutesFromPrevious": 24,
+      "distanceFromPreviousKm": 8.741,
+      "kilometerageKm": 342.498,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 29,
+      "station": "MAGOYE",
+      "fromPreviousStation": "KAMUZYA",
+      "runningMinutesFromPrevious": 29,
+      "distanceFromPreviousKm": 10.111,
+      "kilometerageKm": 352.609,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 30,
+      "station": "KALEYA",
+      "fromPreviousStation": "MAGOYE",
+      "runningMinutesFromPrevious": 42,
+      "distanceFromPreviousKm": 14.917,
+      "kilometerageKm": 367.526,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 31,
+      "station": "MAZABUKA",
+      "fromPreviousStation": "KALEYA",
+      "runningMinutesFromPrevious": 25,
+      "distanceFromPreviousKm": 10.502,
+      "kilometerageKm": 378.028,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 32,
+      "station": "LUBOMBO",
+      "fromPreviousStation": "MAZABUKA",
+      "runningMinutesFromPrevious": 30,
+      "distanceFromPreviousKm": 12.444,
+      "kilometerageKm": 390.472,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 33,
+      "station": "NEGANEGA",
+      "fromPreviousStation": "LUBOMBO",
+      "runningMinutesFromPrevious": 41,
+      "distanceFromPreviousKm": 17.093,
+      "kilometerageKm": 407.565,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 34,
+      "station": "NALUAMA",
+      "fromPreviousStation": "NEGANEGA",
+      "runningMinutesFromPrevious": 37,
+      "distanceFromPreviousKm": 10.885,
+      "kilometerageKm": 418.45,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 35,
+      "station": "KAFUE",
+      "fromPreviousStation": "NALUAMA",
+      "runningMinutesFromPrevious": 18,
+      "distanceFromPreviousKm": 7.558,
+      "kilometerageKm": 426.008,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 36,
+      "station": "CHIPONGWE",
+      "fromPreviousStation": "KAFUE",
+      "runningMinutesFromPrevious": 43,
+      "distanceFromPreviousKm": 17.878,
+      "kilometerageKm": 443.886,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 37,
+      "station": "MAPEPI",
+      "fromPreviousStation": "CHIPONGWE",
+      "runningMinutesFromPrevious": 25,
+      "distanceFromPreviousKm": 9.774,
+      "kilometerageKm": 453.66,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 38,
+      "station": "LILAYI",
+      "fromPreviousStation": "MAPEPI",
+      "runningMinutesFromPrevious": 35,
+      "distanceFromPreviousKm": 9.899,
+      "kilometerageKm": 463.559,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 39,
+      "station": "LUSAKA",
+      "fromPreviousStation": "LILAYI",
+      "runningMinutesFromPrevious": 40,
+      "distanceFromPreviousKm": 10.438,
+      "kilometerageKm": 473.997,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 40,
+      "station": "NGWERERE",
+      "fromPreviousStation": "LUSAKA",
+      "runningMinutesFromPrevious": 44,
+      "distanceFromPreviousKm": 15.129,
+      "kilometerageKm": 489.126,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 41,
+      "station": "CHIKUMBI",
+      "fromPreviousStation": "NGWERERE",
+      "runningMinutesFromPrevious": 32,
+      "distanceFromPreviousKm": 8.551,
+      "kilometerageKm": 497.677,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 42,
+      "station": "KARUBWE",
+      "fromPreviousStation": "CHIKUMBI",
+      "runningMinutesFromPrevious": 25,
+      "distanceFromPreviousKm": 10.218,
+      "kilometerageKm": 507.895,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 43,
+      "station": "MUTOYO",
+      "fromPreviousStation": "KARUBWE",
+      "runningMinutesFromPrevious": 20,
+      "distanceFromPreviousKm": 10.163,
+      "kilometerageKm": 518.058,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 44,
+      "station": "CHISAMBA",
+      "fromPreviousStation": "MUTOYO",
+      "runningMinutesFromPrevious": 18,
+      "distanceFromPreviousKm": 8.944,
+      "kilometerageKm": 527.002,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 45,
+      "station": "MISWA",
+      "fromPreviousStation": "CHISAMBA",
+      "runningMinutesFromPrevious": 29,
+      "distanceFromPreviousKm": 14.302,
+      "kilometerageKm": 541.304,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 46,
+      "station": "NANKUNKO",
+      "fromPreviousStation": "MISWA",
+      "runningMinutesFromPrevious": 14,
+      "distanceFromPreviousKm": 6.092,
+      "kilometerageKm": 547.396,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 47,
+      "station": "CHIKONKOMENE",
+      "fromPreviousStation": "NANKUNKO",
+      "runningMinutesFromPrevious": 18,
+      "distanceFromPreviousKm": 7.369,
+      "kilometerageKm": 554.765,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 48,
+      "station": "KALWELWE",
+      "fromPreviousStation": "CHIKONKOMENE",
+      "runningMinutesFromPrevious": 27,
+      "distanceFromPreviousKm": 9.7,
+      "kilometerageKm": 564.465,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 49,
+      "station": "NYAMA",
+      "fromPreviousStation": "KALWELWE",
+      "runningMinutesFromPrevious": 25,
+      "distanceFromPreviousKm": 6.45,
+      "kilometerageKm": 570.915,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 50,
+      "station": "KASAVASA",
+      "fromPreviousStation": "NYAMA",
+      "runningMinutesFromPrevious": 17,
+      "distanceFromPreviousKm": 6.99,
+      "kilometerageKm": 577.905,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 51,
+      "station": "KABWE",
+      "fromPreviousStation": "KASAVASA",
+      "runningMinutesFromPrevious": 42,
+      "distanceFromPreviousKm": 16.533,
+      "kilometerageKm": 594.438,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 52,
+      "station": "NATUSEKO",
+      "fromPreviousStation": "KABWE",
+      "runningMinutesFromPrevious": 32,
+      "distanceFromPreviousKm": 7.884,
+      "kilometerageKm": 602.322,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 53,
+      "station": "MULUNGUSHI",
+      "fromPreviousStation": "NATUSEKO",
+      "runningMinutesFromPrevious": 51,
+      "distanceFromPreviousKm": 12.857,
+      "kilometerageKm": 615.179,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 54,
+      "station": "CHIBWE",
+      "fromPreviousStation": "MULUNGUSHI",
+      "runningMinutesFromPrevious": 24,
+      "distanceFromPreviousKm": 7.321,
+      "kilometerageKm": 622.5,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 55,
+      "station": "LUANSHIMBA",
+      "fromPreviousStation": "CHIBWE",
+      "runningMinutesFromPrevious": 49,
+      "distanceFromPreviousKm": 24.0,
+      "kilometerageKm": 646.5,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 56,
+      "station": "SHIPUNGU",
+      "fromPreviousStation": "LUANSHIMBA",
+      "runningMinutesFromPrevious": 6,
+      "distanceFromPreviousKm": 2.85,
+      "kilometerageKm": 649.35,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 57,
+      "station": "KAPIRIMPOSHI",
+      "fromPreviousStation": "SHIPUNGU",
+      "runningMinutesFromPrevious": 14,
+      "distanceFromPreviousKm": 6.895,
+      "kilometerageKm": 656.245,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 58,
+      "station": "LUKANDA",
+      "fromPreviousStation": "KAPIRIMPOSHI",
+      "runningMinutesFromPrevious": 25,
+      "distanceFromPreviousKm": 9.688,
+      "kilometerageKm": 665.933,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 59,
+      "station": "FUBERA",
+      "fromPreviousStation": "LUKANDA",
+      "runningMinutesFromPrevious": 26,
+      "distanceFromPreviousKm": 6.817,
+      "kilometerageKm": 672.75,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 60,
+      "station": "KAMPOYO",
+      "fromPreviousStation": "FUBERA",
+      "runningMinutesFromPrevious": 33,
+      "distanceFromPreviousKm": 6.683,
+      "kilometerageKm": 679.433,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 61,
+      "station": "KASHITU",
+      "fromPreviousStation": "KAMPOYO",
+      "runningMinutesFromPrevious": 30,
+      "distanceFromPreviousKm": 7.572,
+      "kilometerageKm": 687.005,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 62,
+      "station": "KEBAMBA",
+      "fromPreviousStation": "KASHITU",
+      "runningMinutesFromPrevious": 29,
+      "distanceFromPreviousKm": 7.245,
+      "kilometerageKm": 694.25,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 63,
+      "station": "KATANINO",
+      "fromPreviousStation": "KEBAMBA",
+      "runningMinutesFromPrevious": 22,
+      "distanceFromPreviousKm": 5.469,
+      "kilometerageKm": 699.719,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 64,
+      "station": "FILATO",
+      "fromPreviousStation": "KATANINO",
+      "runningMinutesFromPrevious": 37,
+      "distanceFromPreviousKm": 9.281,
+      "kilometerageKm": 709.0,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 65,
+      "station": "WALAMBA",
+      "fromPreviousStation": "FILATO",
+      "runningMinutesFromPrevious": 21,
+      "distanceFromPreviousKm": 5.305,
+      "kilometerageKm": 714.305,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 66,
+      "station": "MIENGWE",
+      "fromPreviousStation": "WALAMBA",
+      "runningMinutesFromPrevious": 45,
+      "distanceFromPreviousKm": 12.855,
+      "kilometerageKm": 727.16,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 67,
+      "station": "KAFULAFUTA",
+      "fromPreviousStation": "MIENGWE",
+      "runningMinutesFromPrevious": 24,
+      "distanceFromPreviousKm": 7.477,
+      "kilometerageKm": 734.637,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 68,
+      "station": "CHERA",
+      "fromPreviousStation": "KAFULAFUTA",
+      "runningMinutesFromPrevious": 19,
+      "distanceFromPreviousKm": 7.567,
+      "kilometerageKm": 742.204,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 69,
+      "station": "CHIKULULU",
+      "fromPreviousStation": "CHERA",
+      "runningMinutesFromPrevious": 32,
+      "distanceFromPreviousKm": 10.012,
+      "kilometerageKm": 752.216,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 70,
+      "station": "MUNKULUNGWE",
+      "fromPreviousStation": "CHIKULULU",
+      "runningMinutesFromPrevious": 24,
+      "distanceFromPreviousKm": 10.204,
+      "kilometerageKm": 762.42,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 71,
+      "station": "BWANA MKUBWA",
+      "fromPreviousStation": "MUNKULUNGWE",
+      "runningMinutesFromPrevious": 21,
+      "distanceFromPreviousKm": 9.011,
+      "kilometerageKm": 771.431,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 72,
+      "station": "NDOLA",
+      "fromPreviousStation": "BWANA MKUBWA",
+      "runningMinutesFromPrevious": 38,
+      "distanceFromPreviousKm": 10.402,
+      "kilometerageKm": 781.833,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 73,
+      "station": "KANIKI",
+      "fromPreviousStation": "NDOLA",
+      "runningMinutesFromPrevious": 65,
+      "distanceFromPreviousKm": 15.8,
+      "kilometerageKm": 15.8,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 74,
+      "station": "MABOTE",
+      "fromPreviousStation": "KANIKI",
+      "runningMinutesFromPrevious": 138,
+      "distanceFromPreviousKm": 26.021,
+      "kilometerageKm": 41.821,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    },
+    {
+      "sequence": 75,
+      "station": "NKANA-KITWE",
+      "fromPreviousStation": "MABOTE",
+      "runningMinutesFromPrevious": 64,
+      "distanceFromPreviousKm": 24.283,
+      "kilometerageKm": 66.104,
+      "trainClass": "Passenger",
+      "sourceSheet": "Passenger Running Time"
+    }
+  ],
+  "freight": [
+    {
+      "sequence": 1,
+      "station": "LIVINGSTONE",
+      "fromPreviousStation": null,
+      "runningMinutesFromPrevious": null,
+      "distanceFromPreviousKm": null,
+      "kilometerageKm": 8.902,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 2,
+      "station": "NATEBE",
+      "fromPreviousStation": "LIVINGSTONE",
+      "runningMinutesFromPrevious": 34,
+      "distanceFromPreviousKm": 14.188,
+      "kilometerageKm": 23.09,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 3,
+      "station": "SENKOBO",
+      "fromPreviousStation": "NATEBE",
+      "runningMinutesFromPrevious": 44,
+      "distanceFromPreviousKm": 18.419,
+      "kilometerageKm": 41.509,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 4,
+      "station": "ZIMBA",
+      "fromPreviousStation": "SENKOBO",
+      "runningMinutesFromPrevious": 119,
+      "distanceFromPreviousKm": 49.541,
+      "kilometerageKm": 91.05,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 5,
+      "station": "BOWWOOD",
+      "fromPreviousStation": "ZIMBA",
+      "runningMinutesFromPrevious": 69,
+      "distanceFromPreviousKm": 28.619,
+      "kilometerageKm": 119.669,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 6,
+      "station": "KALOMO",
+      "fromPreviousStation": "BOWWOOD",
+      "runningMinutesFromPrevious": 64,
+      "distanceFromPreviousKm": 26.8,
+      "kilometerageKm": 146.469,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 7,
+      "station": "TARA",
+      "fromPreviousStation": "KALOMO",
+      "runningMinutesFromPrevious": 74,
+      "distanceFromPreviousKm": 36.874,
+      "kilometerageKm": 183.343,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 8,
+      "station": "CHOMA",
+      "fromPreviousStation": "TARA",
+      "runningMinutesFromPrevious": 67,
+      "distanceFromPreviousKm": 33.616,
+      "kilometerageKm": 216.959,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 9,
+      "station": "BATOKA",
+      "fromPreviousStation": "CHOMA",
+      "runningMinutesFromPrevious": 62,
+      "distanceFromPreviousKm": 30.794,
+      "kilometerageKm": 247.753,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 10,
+      "station": "MUZOKA",
+      "fromPreviousStation": "BATOKA",
+      "runningMinutesFromPrevious": 30,
+      "distanceFromPreviousKm": 15.111,
+      "kilometerageKm": 262.864,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 11,
+      "station": "PEMBA",
+      "fromPreviousStation": "MUZOKA",
+      "runningMinutesFromPrevious": 45,
+      "distanceFromPreviousKm": 18.928,
+      "kilometerageKm": 281.792,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 12,
+      "station": "MONZE",
+      "fromPreviousStation": "PEMBA",
+      "runningMinutesFromPrevious": 114,
+      "distanceFromPreviousKm": 36.129,
+      "kilometerageKm": 317.921,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 13,
+      "station": "MAGOYE",
+      "fromPreviousStation": "MONZE",
+      "runningMinutesFromPrevious": 114,
+      "distanceFromPreviousKm": 34.688,
+      "kilometerageKm": 352.609,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 14,
+      "station": "MAZABUKA",
+      "fromPreviousStation": "MAGOYE",
+      "runningMinutesFromPrevious": 80,
+      "distanceFromPreviousKm": 25.419,
+      "kilometerageKm": 378.028,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 15,
+      "station": "LUBOMBO",
+      "fromPreviousStation": "MAZABUKA",
+      "runningMinutesFromPrevious": 37,
+      "distanceFromPreviousKm": 12.444,
+      "kilometerageKm": 390.472,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 16,
+      "station": "KAFUE",
+      "fromPreviousStation": "LUBOMBO",
+      "runningMinutesFromPrevious": 114,
+      "distanceFromPreviousKm": 35.536,
+      "kilometerageKm": 426.008,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 17,
+      "station": "LILAYI",
+      "fromPreviousStation": "KAFUE",
+      "runningMinutesFromPrevious": 119,
+      "distanceFromPreviousKm": 37.551,
+      "kilometerageKm": 463.559,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 18,
+      "station": "LUSAKA",
+      "fromPreviousStation": "LILAYI",
+      "runningMinutesFromPrevious": 40,
+      "distanceFromPreviousKm": 10.438,
+      "kilometerageKm": 473.997,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 19,
+      "station": "NGWERERE",
+      "fromPreviousStation": "LUSAKA",
+      "runningMinutesFromPrevious": 48,
+      "distanceFromPreviousKm": 15.129,
+      "kilometerageKm": 489.126,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 20,
+      "station": "CHISAMBA",
+      "fromPreviousStation": "NGWERERE",
+      "runningMinutesFromPrevious": 107,
+      "distanceFromPreviousKm": 37.876,
+      "kilometerageKm": 527.002,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 21,
+      "station": "CHIKONKOMENE",
+      "fromPreviousStation": "CHISAMBA",
+      "runningMinutesFromPrevious": 71,
+      "distanceFromPreviousKm": 27.763,
+      "kilometerageKm": 554.765,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 22,
+      "station": "KASAVASA",
+      "fromPreviousStation": "CHIKONKOMENE",
+      "runningMinutesFromPrevious": 81,
+      "distanceFromPreviousKm": 23.14,
+      "kilometerageKm": 577.905,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 23,
+      "station": "KABWE",
+      "fromPreviousStation": "KASAVASA",
+      "runningMinutesFromPrevious": 48,
+      "distanceFromPreviousKm": 16.533,
+      "kilometerageKm": 594.438,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 24,
+      "station": "NATUSEKO",
+      "fromPreviousStation": "KABWE",
+      "runningMinutesFromPrevious": 34,
+      "distanceFromPreviousKm": 7.884,
+      "kilometerageKm": 602.322,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 25,
+      "station": "LUANSHIMBA",
+      "fromPreviousStation": "NATUSEKO",
+      "runningMinutesFromPrevious": 136,
+      "distanceFromPreviousKm": 44.178,
+      "kilometerageKm": 646.5,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 26,
+      "station": "KAPIRIMPOSHI",
+      "fromPreviousStation": "LUANSHIMBA",
+      "runningMinutesFromPrevious": 23,
+      "distanceFromPreviousKm": 9.745,
+      "kilometerageKm": 656.245,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 27,
+      "station": "KASHITU",
+      "fromPreviousStation": "KAPIRIMPOSHI",
+      "runningMinutesFromPrevious": 118,
+      "distanceFromPreviousKm": 30.76,
+      "kilometerageKm": 687.005,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 28,
+      "station": "WALAMBA",
+      "fromPreviousStation": "KASHITU",
+      "runningMinutesFromPrevious": 109,
+      "distanceFromPreviousKm": 27.3,
+      "kilometerageKm": 714.305,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 29,
+      "station": "KAFULAFUTA",
+      "fromPreviousStation": "WALAMBA",
+      "runningMinutesFromPrevious": 74,
+      "distanceFromPreviousKm": 20.332,
+      "kilometerageKm": 734.637,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 30,
+      "station": "BWANA MKUBWA",
+      "fromPreviousStation": "KAFULAFUTA",
+      "runningMinutesFromPrevious": 106,
+      "distanceFromPreviousKm": 36.794,
+      "kilometerageKm": 771.431,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 31,
+      "station": "NDOLA",
+      "fromPreviousStation": "BWANA MKUBWA",
+      "runningMinutesFromPrevious": 34,
+      "distanceFromPreviousKm": 10.402,
+      "kilometerageKm": 781.833,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 32,
+      "station": "KANIKI",
+      "fromPreviousStation": "NDOLA",
+      "runningMinutesFromPrevious": 65,
+      "distanceFromPreviousKm": 15.8,
+      "kilometerageKm": 15.8,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 33,
+      "station": "NKANA-KITWE",
+      "fromPreviousStation": "KANIKI",
+      "runningMinutesFromPrevious": 215,
+      "distanceFromPreviousKm": 50.304,
+      "kilometerageKm": 66.104,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 34,
+      "station": "CHAMBISHI",
+      "fromPreviousStation": "NKANA-KITWE",
+      "runningMinutesFromPrevious": 82,
+      "distanceFromPreviousKm": 97.944,
+      "kilometerageKm": 97.944,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 35,
+      "station": "LUANO",
+      "fromPreviousStation": "CHAMBISHI",
+      "runningMinutesFromPrevious": 74,
+      "distanceFromPreviousKm": 18.556,
+      "kilometerageKm": 116.5,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 36,
+      "station": "CHINGOLA",
+      "fromPreviousStation": "LUANO",
+      "runningMinutesFromPrevious": 44,
+      "distanceFromPreviousKm": 17.46,
+      "kilometerageKm": 133.96,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    },
+    {
+      "sequence": 37,
+      "station": "SAKANIA",
+      "fromPreviousStation": "CHINGOLA",
+      "runningMinutesFromPrevious": 106,
+      "distanceFromPreviousKm": 15.977,
+      "kilometerageKm": 797.81,
+      "trainClass": "Freight",
+      "sourceSheet": "Freight Running Time"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ZRL Working Train Timetable</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <span class="brand-mark">ZRL</span>
+          <div>
+            <p>Zambia Railways Limited</p>
+            <h1>Working Train Timetable</h1>
+          </div>
+        </div>
+
+        <div class="system-state">
+          <span class="status-dot" aria-hidden="true"></span>
+          <strong id="apiStatus">Checking API</strong>
+        </div>
+      </header>
+
+      <section class="control-panel" aria-label="Timetable controls">
+        <label class="field train-field">
+          <span>Train service</span>
+          <select id="trainSelect">
+            <option value="">Loading trains...</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Find station</span>
+          <input id="stationSearch" type="search" placeholder="Search station or code">
+        </label>
+
+        <button id="refreshButton" class="secondary-button" type="button">Refresh</button>
+      </section>
+
+      <section class="summary-grid" aria-label="Selected train summary">
+        <article>
+          <span>Train</span>
+          <strong id="metricTrain">-</strong>
+        </article>
+        <article>
+          <span>Class</span>
+          <strong id="metricType">-</strong>
+        </article>
+        <article>
+          <span>Direction</span>
+          <strong id="metricDirection">-</strong>
+        </article>
+        <article>
+          <span>Rows shown</span>
+          <strong id="metricStops">-</strong>
+        </article>
+        <article>
+          <span>Long dwell stops</span>
+          <strong id="metricDwellStops">-</strong>
+        </article>
+        <article>
+          <span>Scheduled span</span>
+          <strong id="metricSpan">-</strong>
+        </article>
+      </section>
+
+      <section class="workspace">
+        <aside class="service-panel" aria-label="Service details">
+          <div class="panel-section">
+            <h2>Service Details</h2>
+            <dl>
+              <div>
+                <dt>Train</dt>
+                <dd id="detailTrain">-</dd>
+              </div>
+              <div>
+                <dt>Class</dt>
+                <dd id="detailClass">-</dd>
+              </div>
+              <div>
+                <dt>Direction</dt>
+                <dd id="detailDirection">-</dd>
+              </div>
+              <div>
+                <dt>Source</dt>
+                <dd>SQL Server</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="panel-section">
+            <h2>Legend</h2>
+            <ul class="legend-list">
+              <li><span class="badge pass">Pass</span> dwell is 2 minutes or less</li>
+              <li><span class="badge dwell">30 min</span> dwell is more than 2 minutes</li>
+              <li><span class="badge start">Start</span> first departure</li>
+              <li><span class="badge end">End</span> final arrival</li>
+            </ul>
+          </div>
+        </aside>
+
+        <section class="table-card">
+          <div class="table-header">
+            <div>
+              <h2 id="tableTitle">Select a train</h2>
+              <p id="tableSubtitle">Arrival, departure, dwell, and pass values are read from the database.</p>
+            </div>
+            <span id="lastUpdated" class="last-updated">Not loaded</span>
+          </div>
+
+          <div class="message" id="message" hidden></div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>No.</th>
+                  <th>Station</th>
+                  <th>Code</th>
+                  <th>Arrival</th>
+                  <th>Departure</th>
+                  <th>Dwell / Pass</th>
+                  <th>Notes</th>
+                </tr>
+              </thead>
+              <tbody id="timetableBody">
+                <tr>
+                  <td colspan="7" class="empty">Loading timetable...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

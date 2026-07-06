@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ZRL Working Train Timetable</title>
+    <link rel="stylesheet" href="styles.css?v=42">
+  </head>
+  <body>
+    <section class="login-page" id="loginPage">
+      <form class="login-card" id="loginForm">
+        <div class="login-brand">
+          <span class="kicker">Zambia Railways Limited</span>
+          <h1>Working Train Timetable</h1>
+          <p>Operations control access</p>
+        </div>
+
+        <div class="field">
+          <label for="loginUsername">Username</label>
+          <input id="loginUsername" type="text" autocomplete="username" required>
+        </div>
+
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" type="password" autocomplete="current-password" required>
+        </div>
+
+        <button class="button primary-button login-button" type="submit">Sign In</button>
+
+        <div class="login-status" id="loginStatus"></div>
+      </form>
+    </section>
+
+    <main class="app is-hidden" id="mainApp">
+      <header class="topbar">
+        <div class="brand">
+          <span class="kicker">Zambia Railways Limited</span>
+          <h1>Working Train Timetable</h1>
+          <div class="subtitle">Plan, record, and monitor train movements from one screen.</div>
+        </div>
+        <div class="validity">
+          <span>Reference document</span>
+          <strong>2016 Working Timetable</strong>
+        </div>
+      </header>
+
+      <nav class="tabs" aria-label="Work areas">
+        <button class="tab is-active" type="button" data-tab="master">Planned Timetable</button>
+        <button class="tab" type="button" data-tab="planned-log">Planned Reports</button>
+        <button class="tab" type="button" data-tab="operations">Daily Operation Log</button>
+        <button class="tab" type="button" data-tab="reports">Daily Operation Reports</button>
+        <button class="tab" type="button" data-tab="transit">Transit Time</button>
+        <button class="tab" type="button" data-tab="dwelling">Dwell Time</button>
+      </nav>
+
+      <section class="controls tab-content is-active" id="master-controls" aria-label="Timetable controls">
+        <div class="field">
+          <label for="trainSelect">Train service</label>
+          <select id="trainSelect">
+            <option value="">Loading trains...</option>
+          </select>
+        </div>
+        <div class="field">
+            <label for="viewSelect">View</label>
+            <select id="viewSelect">
+            <option value="all">All stations</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="stationSearch">Find station</label>
+          <input id="stationSearch" type="search" placeholder="Search by station name or code">
+        </div>
+        <div class="field">
+          <label for="planningStartTime">Start time</label>
+          <input id="planningStartTime" type="time" value="09:00">
+        </div>
+        <div class="plan-actions" aria-label="Plan actions">
+          <button class="button primary-button" id="calculatePlanBtn" type="button">Calculate</button>
+          <button class="button" id="savePlanBtn" type="button">Save</button>
+          <button class="button" id="saveExportPlanBtn" type="button">Save & Export</button>
+          <button class="button" id="resetBtn" type="button">Reset</button>
+        </div>
+      </section>
+
+      <section class="summary tab-content is-active" id="master-summary" aria-label="Service summary">
+        <div class="metric"><span>Direction</span><strong id="metricDirection">-</strong></div>
+        <div class="metric"><span>Route</span><strong id="metricRoute">-</strong></div>
+        <div class="metric"><span>Timing points</span><strong id="metricStops">-</strong></div>
+        <div class="metric"><span>Scheduled span</span><strong id="metricSpan">-</strong></div>
+      </section>
+
+      <section class="workspace tab-content is-active" id="master-panel">
+        <div class="table-panel">
+          <div class="table-meta">
+            <div class="table-title">
+              <strong id="tableTitle">Loading timetable</strong>
+              <span id="tableSubtitle">Times shown in 24-hour format. Overnight movements retain timetable clock time.</span>
+            </div>
+            <span class="status-pill" id="statusPill" data-state="loading">Connecting</span>
+          </div>
+          <div class="table-wrap">
+            <table aria-label="Working timetable">
+              <thead>
+                <tr>
+                  <th>Station</th>
+                  <th>Point-to-point km</th>
+                  <th>Transit</th>
+                  <th>Avg Speed</th>
+                  <th>Arrival</th>
+                  <th>Departure</th>
+                  <th>Dwell</th>
+                  <th>Notes</th>
+                </tr>
+              </thead>
+              <tbody id="timetableBody">
+                <tr><td colspan="8" class="empty">Loading timetable...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="side-panel" aria-label="Train details">
+          <div class="panel-section">
+            <h2>Service Details</h2>
+            <div class="detail-list">
+              <div class="detail"><span>Train</span><strong id="detailTrain">-</strong></div>
+              <div class="detail"><span>Class</span><strong id="detailClass">-</strong></div>
+              <div class="detail"><span>Origin</span><strong id="detailOrigin">-</strong></div>
+              <div class="detail"><span>Destination</span><strong id="detailDestination">-</strong></div>
+              <div class="detail"><span>Record</span><strong>Planned</strong></div>
+            </div>
+          </div>
+          <div class="panel-section">
+            <h2>Route Snapshot</h2>
+            <div class="timeline" id="timeline"></div>
+          </div>
+          <div class="panel-section">
+            <h2>Legend</h2>
+            <div class="legend">
+              <div><span class="stop badge-start">Start</span> first scheduled departure.</div>
+              <div><span class="stop badge-end">End</span> final scheduled arrival.</div>
+              <div><span class="stop">Pass</span> dwell is 2 minutes or less.</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="reference-panel tab-content" id="operations-panel" aria-label="Daily operations log">
+        <div class="reference-header">
+          <div>
+            <strong>Daily Operation Log</strong>
+          </div>
+          <span class="status-pill" id="operationsStatus" data-state="loading">Ready</span>
+        </div>
+
+        <div class="operation-train-selector" aria-label="Daily operation train tabs">
+          <div class="operation-train-tabs" id="operationTrainTabs"></div>
+        </div>
+
+        <div class="operation-train-context" aria-label="Selected train summary">
+          <div>
+            <span>Active train</span>
+            <strong id="operationActiveTrain">-</strong>
+          </div>
+          <div>
+            <span>Direction</span>
+            <strong id="operationActiveDirection">-</strong>
+          </div>
+          <div class="operation-context-wide">
+            <span>Route</span>
+            <strong id="operationActiveRoute">-</strong>
+          </div>
+          <div>
+            <span>Records</span>
+            <strong id="operationActiveRecords">0 today</strong>
+          </div>
+        </div>
+
+        <form class="operations-form" id="operationsForm">
+          <div class="field">
+            <label for="operationDate">Date</label>
+            <input id="operationDate" type="date" required>
+          </div>
+
+          <div class="field operation-train-field">
+            <label for="operationTrainNumber">Train</label>
+            <select id="operationTrainNumber" required>
+              <option value="">Select train</option>
+            </select>
+          </div>
+
+          <div class="field field-small">
+            <label for="operationLoco">Loco</label>
+            <select id="operationLoco">
+              <option value="">Select loco</option>
+            </select>
+          </div>
+
+          <div class="field field-small">
+            <label for="operationLoco2">Loco 2</label>
+            <input id="operationLoco2" type="text" placeholder="Optional">
+          </div>
+
+          <div class="field">
+            <label for="operationTrainDriver">Train Driver</label>
+            <select id="operationTrainDriver">
+              <option value="">Select driver</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="operationTrainAssistant">Train Assistant</label>
+            <select id="operationTrainAssistant">
+              <option value="">Select assistant</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="operationCommodity">Consist</label>
+            <input id="operationCommodity" type="text" list="commodityOptions" placeholder="Type consist">
+            <datalist id="commodityOptions"></datalist>
+          </div>
+
+          <div class="field">
+            <label for="operationStation">Station</label>
+            <select id="operationStation" required>
+              <option value="">Select station</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="plannedArrivalTime">Planned arrival</label>
+            <input id="plannedArrivalTime" type="time" readonly>
+          </div>
+
+          <div class="field">
+            <label for="actualArrivalTime">Actual arrival</label>
+            <input id="actualArrivalTime" type="time">
+          </div>
+
+          <div class="field">
+            <label for="arrivalDelayMinutes">Arrival delay</label>
+            <input id="arrivalDelayMinutes" type="text" value="-" readonly>
+          </div>
+
+          <div class="field">
+            <label for="plannedDepartureTime">Planned departure</label>
+            <input id="plannedDepartureTime" type="time" readonly>
+          </div>
+
+          <div class="field">
+            <label for="actualDepartureTime">Actual departure</label>
+            <input id="actualDepartureTime" type="time">
+          </div>
+
+          <div class="field">
+            <label for="departureDelayMinutes">Departure delay</label>
+            <input id="departureDelayMinutes" type="text" value="-" readonly>
+          </div>
+
+          <div class="field">
+            <label for="delayMinutes">Overall delay</label>
+            <input id="delayMinutes" type="text" value="-" readonly>
+          </div>
+
+          <div class="field">
+            <label for="delayStatus">Status</label>
+            <input id="delayStatus" type="text" value="-" readonly>
+          </div>
+
+          <div class="field">
+            <label for="destinationReached">Destination reached?</label>
+            <select id="destinationReached" disabled>
+              <option value="no">No</option>
+              <option value="yes">Yes</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="delayReason">Delay reason</label>
+            <select id="delayReason">
+              <option value="">Select reason</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="controllerName">Controller</label>
+            <select id="controllerName">
+              <option value="">Select controller</option>
+              <option value="Bernard Shaba">Bernard Shaba - 030245</option>
+              <option value="Derrick Chaiwa">Derrick Chaiwa - 030228</option>
+              <option value="Isaac Bokola Zulu">Isaac Bokola Zulu - 030242</option>
+              <option value="Nambula Mwiya">Nambula Mwiya - 200800</option>
+            </select>
+          </div>
+
+          <div class="field operations-wide">
+            <label for="operationRemarks">Remarks</label>
+            <input id="operationRemarks" type="text" placeholder="Additional comments">
+          </div>
+
+          <button class="button primary-button" type="submit">Save Log</button>
+        </form>
+
+        <div class="table-wrap reference-wrap">
+          <table aria-label="Daily operations log table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Train</th>
+                <th>Loco</th>
+                <th>Loco 2</th>
+                <th>Train Driver</th>
+                <th>Train Assistant</th>
+                <th>Consist</th>
+                <th>Station</th>
+                <th>Planned Arr.</th>
+                <th>Actual Arr.</th>
+                <th>Planned Dep.</th>
+                <th>Actual Dep.</th>
+                <th>Overall Delay</th>
+                <th>Status</th>
+                <th>Reason</th>
+                <th>Controller</th>
+                <th>Remarks</th>
+              </tr>
+            </thead>
+            <tbody id="operationsBody">
+              <tr><td colspan="17" class="empty">No daily log records loaded yet.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="reference-panel tab-content" id="planned-log-panel" aria-label="Planned log">
+        <div class="reference-header">
+          <div>
+            <strong>Planned Log</strong>
+            <span>Saved planned timetable runs from the planning screen.</span>
+          </div>
+          <div class="header-actions">
+            <button class="button" id="downloadPlannedLogButton" type="button">Download Excel</button>
+            <span class="status-pill" id="plannedLogStatus" data-state="loading">Ready</span>
+          </div>
+        </div>
+        <div class="reference-metrics">
+          <div><span>Source</span><strong>Saved plans</strong></div>
+          <div><span>Record type</span><strong>Planned timetable</strong></div>
+          <div><span>Use</span><strong>Planning history</strong></div>
+        </div>
+        <div class="table-wrap reference-wrap">
+          <table aria-label="Planned log table">
+            <thead>
+              <tr>
+                <th>Run ID</th>
+                <th>Train</th>
+                <th>Type</th>
+                <th>Direction</th>
+                <th>Route</th>
+                <th>Start</th>
+                <th>Mode</th>
+                <th>Rows</th>
+                <th>Created By</th>
+                <th>Created At</th>
+              </tr>
+            </thead>
+            <tbody id="plannedLogBody">
+              <tr><td colspan="10" class="empty">Open this tab to load saved planned timetable runs.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="reference-panel tab-content" id="crews-panel" aria-label="Crews">
+        <div class="reference-header">
+          <div>
+            <strong>Crews</strong>
+            <span>Train drivers, train assistants, and operating crew from the database.</span>
+          </div>
+          <span class="status-pill" id="crewsStatus" data-state="loading">Loading</span>
+        </div>
+        <div class="reference-metrics">
+          <div><span>Table</span><strong>Crew</strong></div>
+          <div><span>Use</span><strong>Train crew selection</strong></div>
+          <div><span>Controller</span><strong>Entered per station</strong></div>
+        </div>
+        <div class="table-wrap reference-wrap">
+          <table aria-label="Crew table">
+            <thead>
+              <tr>
+                <th>Employee ID</th>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Division</th>
+                <th>Region</th>
+                <th>Department</th>
+                <th>Job Title</th>
+              </tr>
+            </thead>
+            <tbody id="crewsBody">
+              <tr><td colspan="7" class="empty">Open this tab to load crew records.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="reference-panel tab-content" id="dwelling-panel" aria-label="Dwelling time">
+        <div class="reference-header">
+          <div>
+            <strong>Dwell Hours</strong>
+            <span>Station stop duration values.</span>
+          </div>
+          <span class="status-pill" id="dwellingStatus" data-state="loading">Loading</span>
+        </div>
+        <div class="reference-metrics">
+          <div><span>Section</span><strong>Dwell Hours</strong></div>
+          <div><span>Record type</span><strong>Station stop</strong></div>
+          <div><span>Use</span><strong>Planned departures</strong></div>
+        </div>
+        <div class="table-wrap reference-wrap">
+          <table aria-label="Dwelling time table">
+            <thead id="dwellingHead"></thead>
+            <tbody id="dwellingBody">
+              <tr><td class="empty">Open this tab to load dwell hours.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="reference-panel tab-content" id="transit-panel" aria-label="Transit time">
+        <div class="reference-header">
+          <div>
+            <strong>Transit Hours</strong>
+            <span>Running hours between main stations.</span>
+          </div>
+          <span class="status-pill" id="transitStatus" data-state="loading">Loading</span>
+        </div>
+        <div class="reference-metrics route-metrics">
+          <div><span>Section</span><strong>Transit Hours</strong></div>
+          <div><span>Record type</span><strong>Station pair</strong></div>
+          <div><span>Use</span><strong>Planned arrivals</strong></div>
+        </div>
+        <div class="table-wrap reference-wrap">
+          <table aria-label="Transit time table">
+            <thead id="transitHead"></thead>
+            <tbody id="transitBody">
+              <tr><td class="empty">Open this tab to load transit hours.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="reference-panel tab-content" id="commodities-panel" aria-label="Commodities">
+        <div class="reference-header">
+          <div>
+            <strong>Commodities</strong>
+            <span>Goods or cargo carried by freight and mixed trains.</span>
+          </div>
+          <span class="status-pill" id="commoditiesStatus" data-state="loading">Loading</span>
+        </div>
+        <div class="reference-metrics">
+          <div><span>Meaning</span><strong>Type of cargo</strong></div>
+          <div><span>Examples</span><strong>Copper, fuel, maize</strong></div>
+          <div><span>Use</span><strong>Daily operation log</strong></div>
+        </div>
+        <div class="table-wrap reference-wrap">
+          <table aria-label="Commodity table">
+            <thead id="commoditiesHead"></thead>
+            <tbody id="commoditiesBody">
+              <tr><td class="empty">Open this tab to load commodity records.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="reference-panel tab-content" id="reports-panel" aria-label="Reports">
+        <div class="reference-header">
+          <div>
+            <strong>Reports</strong>
+            <span>Full train movement reports from origin to destination.</span>
+          </div>
+          <div class="header-actions">
+            <button class="button" id="downloadReportsButton" type="button">Download Excel</button>
+            <span class="status-pill" id="reportsStatus" data-state="loading">Ready</span>
+          </div>
+        </div>
+        <div class="monthend-panel" id="monthendPanel">
+          <div class="monthend-title">
+            <strong>Month-End Performance</strong>
+            <span>Saved daily operation log summary.</span>
+          </div>
+          <div class="monthend-grid" id="monthendBody">
+            <div class="empty">Open this tab to calculate month-end performance.</div>
+          </div>
+        </div>
+        <div class="reports-list" id="reportsBody">
+          <div class="empty">Open this tab to load reports.</div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        © 2026 Zambia Railways Limited. Working Train Timetable System. Developed by the ICT Section.
+      </footer>
+    </main>
+
+    <script src="script.js?v=94"></script>
+  </body>
+</html>
